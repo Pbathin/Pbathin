@@ -28,11 +28,13 @@ I build software that turns complex requirements into maintainable, useful digit
 
 ## Engineering toolkit
 
-<p>
-  <img src="stack-interface.png" alt="Interface engineering: React, Next.js, TypeScript" width="260" />
-  <img src="stack-services.png" alt="Application services: Node.js, NestJS, FastAPI" width="260" />
-  <img src="stack-data.png" alt="Data systems: PostgreSQL, MongoDB, Redis" width="260" />
-  <img src="stack-intelligence.png" alt="Applied AI: RAG, Ollama, pgvector" width="260" />
+<p align="center">
+  <img src="stack-interface.png" alt="Interface engineering: React, Next.js, TypeScript" width="385" />
+  <img src="stack-services.png" alt="Application services: Node.js, NestJS, FastAPI" width="385" />
+</p>
+<p align="center">
+  <img src="stack-data.png" alt="Data systems: PostgreSQL, MongoDB, Redis" width="385" />
+  <img src="stack-intelligence.png" alt="Applied AI: RAG, Ollama, pgvector" width="385" />
 </p>
 
 Also working with React Native, Expo, Python, Firebase, Clerk, BGE-M3, Qwen2.5-Coder, Tailwind CSS, Material UI, monorepos and automated testing.
