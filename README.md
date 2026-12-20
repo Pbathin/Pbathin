@@ -1,30 +1,52 @@
 <a href="https://byapb.com">
-  <img src="byapb-banner.png" alt="Athin P B — Software engineering × artificial intelligence. BYAPB." width="100%">
+  <img src="github-banner.jpg" alt="Athin P B — Software Engineering × AI. BYAPB engineering blueprint." width="100%">
 </a>
 
-<h1 align="center">Athin P B</h1>
-
-<p align="center"><strong>Software Developer @ Tecnotree · Full-stack engineering · Applied AI · Security-aware systems</strong></p>
+<p align="center"><strong>Software Developer @ Tecnotree · Full-stack Engineering · Enterprise Systems · Applied AI</strong></p>
 
 <p align="center">
-  <a href="https://byapb.com"><strong>Explore my portfolio ↗</strong></a>
+  <a href="https://byapb.com"><strong>Portfolio ↗</strong></a>
   &nbsp;•&nbsp;
   <a href="https://byapb.com/professional/">Professional profile</a>
   &nbsp;•&nbsp;
   <a href="https://www.linkedin.com/in/athinpb/">LinkedIn</a>
   &nbsp;•&nbsp;
-  <a href="mailto:athin04pb@gmail.com">Email</a>
+  <a href="mailto:athin04pb@gmail.com">Contact</a>
 </p>
 
-## Engineering at the intersection of products, systems and AI
+## Software that connects systems, people and intelligence
 
-I build software that turns complex requirements into maintainable, useful digital experiences. At **Tecnotree**, I contribute to enterprise telecom web applications, configuration-driven UI architecture, API integrations, and responsive B2B/B2B2X experiences.
+I build maintainable software at the intersection of product engineering, systems architecture and artificial intelligence. At **Tecnotree**, I contribute to enterprise telecom web experiences, configuration-driven UI architecture, reusable components, API integrations and responsive B2B/B2B2X platforms.
 
-| Focus | How I apply it |
-| :--- | :--- |
-| **Software engineering** | Modular systems, reusable interfaces, cross-platform development, reliable APIs |
-| **Applied AI** | Retrieval-augmented generation, local language models, code intelligence, evidence-linked answers |
-| **Security-aware design** | Authentication, role-based access, session boundaries, privacy and regression verification |
+My focus is **modular architecture**, **security-aware engineering**, and **AI-assisted development** that is reviewed, tested and grounded in real requirements.
+
+## Selected work
+
+<a href="AFA-Studio.md"><img src="showcase-afa.png" alt="AFA Studio — AI prototype for repository-aware functional analysis. RAG, FastAPI, Ollama, pgvector. Read case study." width="100%"></a>
+
+**[AFA Studio — case study](AFA-Studio.md)** · Personal AI MVP exploring context-aware source-code intelligence, hybrid retrieval and cited answers. Integration revalidation is in progress.
+
+<p align="center">
+  <a href="DDIMS.md"><img src="showcase-ddims.png" alt="DDIMS — systems prototype; role-aware administration using Next.js, NestJS and MongoDB. Read case study." width="385"></a>
+  <a href="BYAPB.md"><img src="showcase-byapb.png" alt="BYAPB — personal brand; interactive developer portfolio. Read case study." width="385"></a>
+</p>
+<p align="center"><a href="DDIMS.md"><strong>DDIMS case study</strong></a> · <a href="DDIMS-UI-README.md">Public UI guide</a> &nbsp;|&nbsp; <a href="BYAPB.md"><strong>BYAPB case study</strong></a> · <a href="https://byapb.com">Live portfolio</a></p>
+
+<p align="center">
+  <a href="Daan-Sethu.md"><img src="showcase-daan.png" alt="Daan Sethu — mobile prototype for donation workflows and identity; React Native, Expo, Firebase. Read case study." width="385"></a>
+  <a href="Acureatus.md"><img src="showcase-acureatus.png" alt="Acureatus — hosted healthcare website built with Next.js, TypeScript and EmailJS. Read case study." width="385"></a>
+</p>
+<p align="center"><a href="Daan-Sethu.md"><strong>Daan Sethu case study</strong></a> · <a href="https://github.com/Pbathin/Daan-Sethu">Source</a> · <a href="Daan-Sethu-README.md">Guide</a> &nbsp;|&nbsp; <a href="Acureatus.md"><strong>Acureatus case study</strong></a> · <a href="https://acureatus-apb.vercel.app/">Live website</a></p>
+
+<details>
+<summary><strong>Additional public repositories and documentation</strong></summary>
+
+- [DDIMS-UI public prototype](https://github.com/Pbathin/DDIMS-UI) — typed React interface, demo session boundaries and responsive admin workflows; [repository guide](DDIMS-UI-README.md).
+- [Laboratory Management System](https://github.com/Pbathin/Laboratory-Management-system-) — Java and MySQL academic project for lab bookings and inventory; schema-only database initialization.
+
+Private repositories stay private. Illustrations represent engineering concepts rather than actual application screenshots.
+
+</details>
 
 ## Engineering toolkit
 
@@ -39,30 +61,11 @@ I build software that turns complex requirements into maintainable, useful digit
 
 Also working with React Native, Expo, Python, Firebase, Clerk, BGE-M3, Qwen2.5-Coder, Tailwind CSS, Material UI, monorepos and automated testing.
 
-## Selected projects
+## Engineering principles
 
-| Project | Engineering showcase |
-| :--- | :--- |
-| **[AFA Studio](AFA-Studio.md)** · AI prototype | Repository-aware functional analysis using hybrid retrieval, static code analysis and source citations. **MVP; revalidation in progress.** |
-| **[DDIMS](DDIMS.md)** · Systems prototype | Multi-level administration, role-aware workflows and modular cross-platform architecture. [Public UI guide](DDIMS-UI-README.md) |
-| **[BYAPB](BYAPB.md)** · Personal brand | A mobile-first interactive portfolio with cinematic navigation and a direct professional view. [Visit portfolio ↗](https://byapb.com) |
-| **[Daan Sethu](Daan-Sethu.md)** · Mobile prototype | Cross-platform application exploring identity, Firebase and service integration. [Source](https://github.com/Pbathin/Daan-Sethu) · [Guide](Daan-Sethu-README.md) |
-| **[Acureatus](Acureatus.md)** · Hosted website | Responsive healthcare website with enquiry workflows, multilingual support and AI-assisted delivery. [Visit website ↗](https://acureatus-apb.vercel.app/) |
-
-<details>
-<summary><strong>More engineering work and project documentation</strong></summary>
-
-- [DDIMS-UI public prototype](https://github.com/Pbathin/DDIMS-UI) — typed React interface, demo session boundaries and responsive admin flows; [repository guide and local verification results](DDIMS-UI-README.md).
-- [Laboratory Management System](https://github.com/Pbathin/Laboratory-Management-system-) — Java and MySQL academic project for lab bookings and inventory; schema-only database initialization.
-- Private implementations remain private; selected case studies describe high-level decisions without disclosing source code, confidential configuration or data.
-
-</details>
-
-## Engineering mindset
-
-- **Build with intent:** clear architecture before complexity; maintainable components before shortcuts.
-- **Use AI responsibly:** accelerate prototyping and analysis, then review, test and verify the output.
-- **Make quality visible:** responsive behavior, accessible interactions, security boundaries and repeatable tests.
+- **Design for change:** reusable components, explicit boundaries and maintainable architecture.
+- **AI with judgment:** accelerate analysis and prototyping; validate generated output.
+- **Quality by default:** access control, responsive interfaces, privacy and repeatable tests.
 
 **Recognition:** Top 7 finalist — Anveshan 2025 · Third prize — IASF 2024.
 
