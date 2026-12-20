@@ -30,7 +30,7 @@ An organizational management platform built around hierarchical administration, 
 
 `NestJS` `MongoDB` `Redis` `React Native` `Expo` `Next.js` `Turborepo` `pnpm`
 
-[Explore the engineering overview →](DDIMS.md)
+[Engineering overview →](DDIMS.md) · [DDIMS-UI repository guide →](DDIMS-UI-README.md)
 
 ### BYAPB — Personal brand platform
 
@@ -48,7 +48,7 @@ A React Native application integrating backend services and Clerk authentication
 
 `React Native` `Node.js` `Firebase` `Clerk`
 
-[Engineering overview →](Daan-Sethu.md) · [Public mobile repository](https://github.com/Pbathin/Daan-Sethu)
+[Engineering overview →](Daan-Sethu.md) · [Repository guide →](Daan-Sethu-README.md) · [Public mobile repository](https://github.com/Pbathin/Daan-Sethu)
 
 ### Acureatus — Healthcare website
 
