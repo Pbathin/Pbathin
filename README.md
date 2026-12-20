@@ -1,259 +1,91 @@
-<!-- ========================= HERO ========================= -->
+![Athin P B — Software Engineering × Artificial Intelligence. BYAPB signature Trifold brand.](byapb-banner.png)
 
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=ATHIN%20P%20B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35"
-    width="100%"
-  />
-</p>
+# Athin P B
 
-<h1 align="center">Hey 👋, I'm Athin</h1>
+**Software Developer at Tecnotree · Full-stack engineering · Generative AI and RAG**
 
-<p align="center">
-  <strong>
-    Software Engineer • Full Stack Developer • Secure & Scalable Systems
-  </strong>
-</p>
+I build software that makes complicated systems understandable, secure and usable. My focus spans enterprise applications, modular architecture, cross-platform development and AI-powered engineering tools that ground their answers in evidence.
 
-<p align="center">
-  Building enterprise-grade SaaS platforms, scalable backend systems, and modern mobile/web applications.
-</p>
-
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=1000&center=true&vCenter=true&width=700&lines=React.js+%7C+Next.js+%7C+NestJS+%7C+Node.js;Building+Production-Grade+Applications;System+Design+%7C+Authentication+Architecture;Distributed+Systems+%7C+Scalable+SaaS+Platforms"
-    alt="Typing Animation"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=pbathin&label=Profile%20Views&color=2563eb&style=flat"
-    alt="Profile Views"
-  />
-</p>
+[**Portfolio**](https://byapb.com) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/athinpb/)
 
 ---
 
-<!-- ========================= ABOUT ========================= -->
+## Selected work
 
-<img
-  align="right"
-  alt="Coding"
-  width="320"
-  src="https://user-images.githubusercontent.com/74038190/212897782-96581576-8d28-4e9e-93d7-4f0b5127b0ef.gif"
-/>
+### AFA Studio — AI functional analysis
 
-## 🧠 About Me
+**AI engineering · Functional MVP · Integration revalidation underway**
 
-- 💼 Software Engineer at **Tecnotree**
-- ⚛️ Building scalable SaaS platforms using **React.js**, **Next.js**, and **Node.js**
-- 🔐 Passionate about secure authentication systems, RBAC & distributed architectures
-- 📱 Developing modern mobile applications with **React Native**
-- 🚀 Interested in system design, backend architecture & scalable infrastructure
-- 🌍 Working on B2B & B2B2X telecom platforms used by global operators
-- 🧩 Freelancer building custom full-stack applications for clients
-- 📬 Reach me at: **athin04pb@gmail.com**
+Designed and independently developed an AI-powered platform for understanding unfamiliar codebases, tracing business rules and evaluating proposed changes. Combines retrieval-augmented generation, repository indexing, hybrid search, static code analysis and source-cited responses.
 
----
+`React` `FastAPI` `Ollama` `Qwen2.5-Coder` `BGE-M3` `PostgreSQL` `pgvector`
 
-## 🚀 Currently Working On
+[Explore the engineering overview →](AFA-Studio.md)
 
-- Multi-tenant governance platforms
-- JWT & session-based authentication systems
-- Redis session infrastructure
-- Scalable NestJS backend architecture
-- Workflow automation systems
-- Distributed system patterns
-- Mobile-first React Native applications
+### DDIMS — Digital Diocese Information Management System
 
----
+**Enterprise systems · Independently developed · Web application in progress**
 
-<!-- ========================= SOCIALS ========================= -->
+An organizational management platform built around hierarchical administration, member onboarding, approval workflows and role-based access. Multi-level admin dashboards and RBAC are complete; the Next.js and React web application is under implementation.
 
-## 🌐 Connect With Me
+`NestJS` `MongoDB` `Redis` `React Native` `Expo` `Next.js` `Turborepo` `pnpm`
 
-<p align="left">
-  <a href="https://linkedin.com/in/athinpb" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="35" />
-  </a>
+[Explore the engineering overview →](DDIMS.md)
 
-  <a href="https://github.com/pbathin" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" height="35" />
-  </a>
+### BYAPB — Personal brand platform
 
-  <a href="https://twitter.com/athinpb1" target="_blank">
-    <img src="https://skillicons.dev/icons?i=twitter" height="35" />
-  </a>
+**Creative engineering · Mobile-first experience**
 
-  <a href="https://instagram.com/athin_p_b" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" height="35" />
-  </a>
+An interactive engineering portfolio combining cinematic navigation, accessible professional information and responsive case studies. Focused on reusable components, cross-browser functionality and privacy-conscious decisions.
 
-  <a href="https://www.hackerrank.com/athin04pb" target="_blank">
-    <img
-      src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"
-      height="30"
-    />
-  </a>
-</p>
+[Engineering overview →](BYAPB.md) · [Portfolio](https://byapb.com)
+
+### Daan Sethu — Cross-platform mobile application
+
+**Mobile engineering · Application development**
+
+A React Native application integrating backend services and Clerk authentication, developed to explore reliable cross-platform mobile experiences.
+
+`React Native` `Node.js` `Firebase` `Clerk`
+
+[Engineering overview →](Daan-Sethu.md) · [Public mobile repository](https://github.com/Pbathin/Daan-Sethu)
+
+### Acureatus — Healthcare website
+
+**Frontend engineering · Hosted website · AI-assisted development**
+
+Designed and developed a responsive healthcare website with treatment discovery, pricing, enquiry workflows, multilingual support and communications integrations. AI-assisted development supported UI prototyping, generation, debugging and optimization.
+
+`Next.js` `React` `TypeScript` `Tailwind CSS` `shadcn/ui` `Framer Motion` `EmailJS`
+
+[Engineering overview →](Acureatus.md) · [Project website](https://acureatus-apb.vercel.app/)
 
 ---
 
-<!-- ========================= TECH STACK ========================= -->
+## Additional work
 
-## 🛠️ Tech Stack
+- [Laboratory Management System](https://github.com/Pbathin/Laboratory-Management-system-) — Java and MySQL project for laboratory bookings and inventory management.
 
-<p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=java,js,ts,react,nextjs,nodejs,nestjs,express,react,mongodb,mysql,redis,firebase,git,github,gitlab,postman,docker,tailwind,vscode&perline=6"
-  />
-</p>
+## Experience & recognition
 
----
-
-<!-- ========================= EXPERIENCE ========================= -->
-
-## 💼 Experience
-
-### 🏢 Software Developer — Tecnotree
-
-- Developing scalable telecom SaaS platforms for global telecom operators
-- Building React.js / Next.js interfaces & API-driven systems
-- Working on authentication systems, UAT deployments & production-grade workflows
-- Collaborating across Agile teams to deliver enterprise applications
-- Contributing to performance optimization & scalable UI architecture
+- **Software Developer, Tecnotree:** Enterprise telecom applications, reusable UI architecture, REST API integrations, responsive delivery, testing and security-aware engineering.
+- **Independent development:** Custom full-stack applications, responsive UI/UX and service integrations.
+- **Recognition:** Top 7 finalist — Anveshan 2025; third prize — IASF 2024.
 
 ---
 
-### 🧩 Freelance Full Stack Developer
+## Engineering toolkit
 
-- Building modern web applications and custom client solutions
-- Designing responsive UI/UX systems and scalable backend APIs
-- Delivering production-ready full-stack applications
+- **Application development:** React, Next.js, TypeScript, React Native, Expo, HTML, CSS, Material UI.
+- **Services and data:** Node.js, NestJS, FastAPI, Python, MongoDB, PostgreSQL, Redis, Firebase.
+- **Applied AI:** RAG, local models with Ollama, Qwen2.5-Coder, BGE-M3, pgvector, hybrid retrieval, source-code analysis.
+- **Systems and quality:** Modular architecture, RBAC, authentication, REST APIs, monorepos, responsive design, testing and AI-assisted workflows.
 
-🔗 https://acureatus-apb.vercel.app/
+## What I care about
 
----
+- Making system behavior understandable through clear boundaries and traceable decisions.
+- Treating security, accessibility and performance as engineering requirements.
+- Using AI as a collaborator, with human review and verification.
+- Building experiences that work for the people who use them.
 
-<!-- ========================= PROJECTS ========================= -->
-
-## 💼 Featured Projects
-
-### 🏛️ DDIMS — Digital Diocese Information Management System
-
-> Enterprise-grade diocesan ecosystem management platform built with scalable architecture and secure authentication workflows.
-
-### 🔥 Key Highlights
-- Multi-tenant architecture
-- JWT + Refresh Token authentication
-- Redis session infrastructure
-- Membership approval workflows
-- Region & zone hierarchy management
-- Secure mobile authentication
-- Distributed session architecture
-
-### ⚙️ Tech Stack
-`NestJS` `MongoDB` `Redis` `React Native` `Expo` `Redux Toolkit` `JWT` `Turborepo`
-
----
-
-### 🚀 DaanSethu
-
-> Cross-platform donation platform enabling real-time donor-recipient interaction with secure authentication workflows.
-
-### ⚙️ Tech Stack
-`React Native` `Firebase` `Node.js` `REST APIs`
-
-🔗 https://github.com/Pbathin/Daan-sethu
-
----
-
-### 🌐 Acureatus
-
-> Freelance production-grade web platform focused on modern UI/UX and scalable frontend architecture.
-
-### ⚙️ Tech Stack
-`React.js` `Next.js` `TailwindCSS`
-
-🔗 https://acureatus-apb.vercel.app/
-
----
-
-### 🧪 Laboratory Management System
-
-> Java + MySQL platform for laboratory bookings and inventory management.
-
-### ⚙️ Tech Stack
-`Java` `MySQL`
-
-🔗 https://github.com/Pbathin/Laboratory-Management-system-
-
----
-
-<!-- ========================= STATS ========================= -->
-
-## 📈 GitHub Stats
-
-<p align="center">
-
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=pbathin&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
-  />
-
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=pbathin&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-  />
-
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=pbathin&theme=tokyonight&hide_border=true"
-  />
-</p>
-
----
-
-<!-- ========================= ACTIVITY GRAPH ========================= -->
-
-## 📊 Contribution Graph
-
-<p align="center">
-  <img
-    width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=pbathin&theme=tokyo-night&hide_border=true"
-  />
-</p>
-
----
-
-<!-- ========================= ACHIEVEMENTS ========================= -->
-
-## 🏆 Achievements
-
-- 🥇 Top 7 Finalist — Anveshan 2025
-- 🥉 3rd Prize — IASF 2024
-- 🚀 Built production-grade telecom SaaS platforms at Tecnotree
-- 🔐 Designed scalable authentication & session-management architectures
-
----
-
-## 🔥 Engineering Interests
-
-- Distributed Systems
-- Authentication Architecture
-- Scalable SaaS Platforms
-- Secure Backend Systems
-- API Design
-- System Design
-- Performance Optimization
-- Mobile & Web Platforms
-
----
-
-<p align="center">
-  ⭐️ From <a href="https://github.com/pbathin">Athin</a>
-</p>
+**Connect with me:** [LinkedIn](https://www.linkedin.com/in/athinpb/) · [byapb.com](https://byapb.com) · [Email](mailto:athin04pb@gmail.com)
