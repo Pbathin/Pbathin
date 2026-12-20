@@ -1,91 +1,67 @@
-![Athin P B — Software Engineering × Artificial Intelligence. BYAPB signature Trifold brand.](byapb-banner.png)
+<a href="https://byapb.com">
+  <img src="byapb-banner.png" alt="Athin P B — Software engineering × artificial intelligence. BYAPB." width="100%">
+</a>
 
-# Athin P B
+<h1 align="center">Athin P B</h1>
 
-**Software Developer at Tecnotree · Full-stack engineering · Generative AI and RAG**
+<p align="center"><strong>Software Developer @ Tecnotree · Full-stack engineering · Applied AI · Security-aware systems</strong></p>
 
-I build software that makes complicated systems understandable, secure and usable. My focus spans enterprise applications, modular architecture, cross-platform development and AI-powered engineering tools that ground their answers in evidence.
+<p align="center">
+  <a href="https://byapb.com"><strong>Explore my portfolio ↗</strong></a>
+  &nbsp;•&nbsp;
+  <a href="https://byapb.com/professional/">Professional profile</a>
+  &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/athinpb/">LinkedIn</a>
+  &nbsp;•&nbsp;
+  <a href="mailto:athin04pb@gmail.com">Email</a>
+</p>
 
-[**Portfolio**](https://byapb.com) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/athinpb/)
+## Engineering at the intersection of products, systems and AI
 
----
+I build software that turns complex requirements into maintainable, useful digital experiences. At **Tecnotree**, I contribute to enterprise telecom web applications, configuration-driven UI architecture, API integrations, and responsive B2B/B2B2X experiences.
 
-## Selected work
-
-### AFA Studio — AI functional analysis
-
-**AI engineering · Functional MVP · Integration revalidation underway**
-
-Designed and independently developed an AI-powered platform for understanding unfamiliar codebases, tracing business rules and evaluating proposed changes. Combines retrieval-augmented generation, repository indexing, hybrid search, static code analysis and source-cited responses.
-
-`React` `FastAPI` `Ollama` `Qwen2.5-Coder` `BGE-M3` `PostgreSQL` `pgvector`
-
-[Explore the engineering overview →](AFA-Studio.md)
-
-### DDIMS — Digital Diocese Information Management System
-
-**Enterprise systems · Independently developed · Web application in progress**
-
-An organizational management platform built around hierarchical administration, member onboarding, approval workflows and role-based access. Multi-level admin dashboards and RBAC are complete; the Next.js and React web application is under implementation.
-
-`NestJS` `MongoDB` `Redis` `React Native` `Expo` `Next.js` `Turborepo` `pnpm`
-
-[Engineering overview →](DDIMS.md) · [DDIMS-UI repository guide →](DDIMS-UI-README.md)
-
-### BYAPB — Personal brand platform
-
-**Creative engineering · Mobile-first experience**
-
-An interactive engineering portfolio combining cinematic navigation, accessible professional information and responsive case studies. Focused on reusable components, cross-browser functionality and privacy-conscious decisions.
-
-[Engineering overview →](BYAPB.md) · [Portfolio](https://byapb.com)
-
-### Daan Sethu — Cross-platform mobile application
-
-**Mobile engineering · Application development**
-
-A React Native application integrating backend services and Clerk authentication, developed to explore reliable cross-platform mobile experiences.
-
-`React Native` `Node.js` `Firebase` `Clerk`
-
-[Engineering overview →](Daan-Sethu.md) · [Repository guide →](Daan-Sethu-README.md) · [Public mobile repository](https://github.com/Pbathin/Daan-Sethu)
-
-### Acureatus — Healthcare website
-
-**Frontend engineering · Hosted website · AI-assisted development**
-
-Designed and developed a responsive healthcare website with treatment discovery, pricing, enquiry workflows, multilingual support and communications integrations. AI-assisted development supported UI prototyping, generation, debugging and optimization.
-
-`Next.js` `React` `TypeScript` `Tailwind CSS` `shadcn/ui` `Framer Motion` `EmailJS`
-
-[Engineering overview →](Acureatus.md) · [Project website](https://acureatus-apb.vercel.app/)
-
----
-
-## Additional work
-
-- [Laboratory Management System](https://github.com/Pbathin/Laboratory-Management-system-) — Java and MySQL project for laboratory bookings and inventory management.
-
-## Experience & recognition
-
-- **Software Developer, Tecnotree:** Enterprise telecom applications, reusable UI architecture, REST API integrations, responsive delivery, testing and security-aware engineering.
-- **Independent development:** Custom full-stack applications, responsive UI/UX and service integrations.
-- **Recognition:** Top 7 finalist — Anveshan 2025; third prize — IASF 2024.
-
----
+| Focus | How I apply it |
+| :--- | :--- |
+| **Software engineering** | Modular systems, reusable interfaces, cross-platform development, reliable APIs |
+| **Applied AI** | Retrieval-augmented generation, local language models, code intelligence, evidence-linked answers |
+| **Security-aware design** | Authentication, role-based access, session boundaries, privacy and regression verification |
 
 ## Engineering toolkit
 
-- **Application development:** React, Next.js, TypeScript, React Native, Expo, HTML, CSS, Material UI.
-- **Services and data:** Node.js, NestJS, FastAPI, Python, MongoDB, PostgreSQL, Redis, Firebase.
-- **Applied AI:** RAG, local models with Ollama, Qwen2.5-Coder, BGE-M3, pgvector, hybrid retrieval, source-code analysis.
-- **Systems and quality:** Modular architecture, RBAC, authentication, REST APIs, monorepos, responsive design, testing and AI-assisted workflows.
+<p>
+  <img src="stack-interface.png" alt="Interface engineering: React, Next.js, TypeScript" width="260" />
+  <img src="stack-services.png" alt="Application services: Node.js, NestJS, FastAPI" width="260" />
+  <img src="stack-data.png" alt="Data systems: PostgreSQL, MongoDB, Redis" width="260" />
+  <img src="stack-intelligence.png" alt="Applied AI: RAG, Ollama, pgvector" width="260" />
+</p>
 
-## What I care about
+Also working with React Native, Expo, Python, Firebase, Clerk, BGE-M3, Qwen2.5-Coder, Tailwind CSS, Material UI, monorepos and automated testing.
 
-- Making system behavior understandable through clear boundaries and traceable decisions.
-- Treating security, accessibility and performance as engineering requirements.
-- Using AI as a collaborator, with human review and verification.
-- Building experiences that work for the people who use them.
+## Selected projects
 
-**Connect with me:** [LinkedIn](https://www.linkedin.com/in/athinpb/) · [byapb.com](https://byapb.com) · [Email](mailto:athin04pb@gmail.com)
+| Project | Engineering showcase |
+| :--- | :--- |
+| **[AFA Studio](AFA-Studio.md)** · AI prototype | Repository-aware functional analysis using hybrid retrieval, static code analysis and source citations. **MVP; revalidation in progress.** |
+| **[DDIMS](DDIMS.md)** · Systems prototype | Multi-level administration, role-aware workflows and modular cross-platform architecture. [Public UI guide](DDIMS-UI-README.md) |
+| **[BYAPB](BYAPB.md)** · Personal brand | A mobile-first interactive portfolio with cinematic navigation and a direct professional view. [Visit portfolio ↗](https://byapb.com) |
+| **[Daan Sethu](Daan-Sethu.md)** · Mobile prototype | Cross-platform application exploring identity, Firebase and service integration. [Source](https://github.com/Pbathin/Daan-Sethu) · [Guide](Daan-Sethu-README.md) |
+| **[Acureatus](Acureatus.md)** · Hosted website | Responsive healthcare website with enquiry workflows, multilingual support and AI-assisted delivery. [Visit website ↗](https://acureatus-apb.vercel.app/) |
+
+<details>
+<summary><strong>More engineering work and project documentation</strong></summary>
+
+- [DDIMS-UI public prototype](https://github.com/Pbathin/DDIMS-UI) — typed React interface, demo session boundaries and responsive admin flows; [repository guide and local verification results](DDIMS-UI-README.md).
+- [Laboratory Management System](https://github.com/Pbathin/Laboratory-Management-system-) — Java and MySQL academic project for lab bookings and inventory; schema-only database initialization.
+- Private implementations remain private; selected case studies describe high-level decisions without disclosing source code, confidential configuration or data.
+
+</details>
+
+## Engineering mindset
+
+- **Build with intent:** clear architecture before complexity; maintainable components before shortcuts.
+- **Use AI responsibly:** accelerate prototyping and analysis, then review, test and verify the output.
+- **Make quality visible:** responsive behavior, accessible interactions, security boundaries and repeatable tests.
+
+**Recognition:** Top 7 finalist — Anveshan 2025 · Third prize — IASF 2024.
+
+<p align="center"><a href="https://byapb.com"><strong>byapb.</strong></a> &nbsp;·&nbsp; Software engineering × artificial intelligence</p>
