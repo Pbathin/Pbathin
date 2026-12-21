@@ -38,13 +38,25 @@ My focus is **modular architecture**, **security-aware engineering**, and **AI-a
 </p>
 <p align="center"><a href="Daan-Sethu.md"><strong>Daan Sethu case study</strong></a> · <a href="https://github.com/Pbathin/Daan-Sethu">Source</a> · <a href="Daan-Sethu-README.md">Guide</a> &nbsp;|&nbsp; <a href="Acureatus.md"><strong>Acureatus case study</strong></a> · <a href="https://acureatus-apb.vercel.app/">Live website</a></p>
 
+### Open-source engineering — BYAPB Forge
+
+<a href="https://github.com/Pbathin/byapb-forge"><img src="forge-v1-desktop.png" alt="Forge v1.0 Atlas workspace, captured from the running local application" width="100%"></a>
+
+**[BYAPB Forge — Intelligence Studio](https://github.com/Pbathin/byapb-forge)** · [v1.0.0 release](https://github.com/Pbathin/byapb-forge/releases/tag/v1.0.0) · [Verification](https://github.com/Pbathin/byapb-forge/actions/runs/50848149005)
+
+A local-first, MIT-licensed AI engineering studio with nine workspaces for source-code intelligence, grounded retrieval, optional Ollama inference, persistent vector indexing, change analysis and engineering evaluation. **186 automated unit tests passed.** Python · SQLite · JavaScript · TypeScript · Ollama. No mandatory cloud API or paid service.
+
+<p align="center"><a href="forge-v1-mobile.png"><img src="forge-v1-mobile.png" alt="Actual Forge v1.0 Atlas workspace in a 390-pixel mobile browser viewport" width="195"></a></p>
+
+[Cross-platform verification and screenshot evidence](https://github.com/Pbathin/byapb-forge/actions/runs/50848289948) · [Run locally](https://github.com/Pbathin/byapb-forge#quick-start)
+
 <details>
 <summary><strong>Additional public repositories and documentation</strong></summary>
 
 - [DDIMS-UI public prototype](https://github.com/Pbathin/DDIMS-UI) — typed React interface, demo session boundaries and responsive admin workflows; [repository guide](DDIMS-UI-README.md).
 - [Laboratory Management System](https://github.com/Pbathin/Laboratory-Management-system-) — Java and MySQL academic project for lab bookings and inventory; schema-only database initialization.
 
-Private repositories stay private. Illustrations represent engineering concepts rather than actual application screenshots.
+Private repositories stay private. Project illustration cards represent engineering concepts; the Forge captures are from the running v1.0 application.
 
 </details>
 
